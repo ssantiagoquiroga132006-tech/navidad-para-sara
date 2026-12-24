@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#54162f">
+  <meta name="description" content="Una sorpresa navideña hecha con amor.">
+  <title>Para Sara, mi negra ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><div id="snow"></div><div id="sparkles"></div></div>
+  <header class="topbar"><span class="brand">♡ Sara &amp; Chago · 08.08.2024</span><button id="soundToggle" class="icon-button" type="button" aria-label="Activar o desactivar sonidos">♫ <span>Sonido</span></button></header>
+
+  <main>
+    <section class="screen hero active" id="welcome" aria-labelledby="welcomeTitle">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">24 · 25 diciembre 2026</p>
+        <div class="hero-ornament" aria-hidden="true">✦ ❄ ♡ ❄ ✦</div>
+        <h1 id="welcomeTitle">Para ti,<br><em>Sara, mi negra</em></h1>
+        <p class="hero-copy">Mi negra, aunque esta Navidad nos encuentre en lugares diferentes, quería hacerte sentir un poquito más cerca de mí. Esta sorpresa es para ti, Sara. ♡</p>
+        <button class="button button-gold" data-go="question">Abrir mi sorpresa <span>✧</span></button>
+        <p class="microcopy">Una pequeña aventura hecha especialmente para ti.</p>
+      </div>
+      <div class="corner-deco deco-left" aria-hidden="true">🎄</div><div class="corner-deco deco-right" aria-hidden="true">🎁</div>
+    </section>
+
+    <section class="screen question-screen" id="question" aria-labelledby="questionTitle">
+      <div class="question-card">
+        <div class="character-row" aria-label="Santa, My Melody y Panda navideños">🎅🏻 <span>♡</span> 🎀🐰 <span>♡</span> 🐼</div>
+        <p class="eyebrow dark">Una pregunta muy importante</p>
+        <h2 id="questionTitle">¿Quieres seguir siendo mi persona favorita?</h2>
+        <p class="question-copy">Sara, piénsalo muy bien… aunque Chago tiene una pequeña sospecha de cuál será tu respuesta. 🤭</p>
+        <div class="answer-zone" id="answerZone">
+          <button class="button button-wine" id="yesButton" type="button">¡SÍ, OBVIO! 💗</button>
+          <button class="button button-no" id="noButton" type="button">No 🙃</button>
+        </div>
+        <p class="hint" id="noHint" aria-live="polite">Pista: ese botón parece un poquito inquieto.</p>
+      </div>
+      <div class="side-sticker sticker-melody" aria-hidden="true">🎀🐰</div>
+      <div class="side-sticker sticker-star" aria-hidden="true">✧</div>
+    </section>
+
+    <section class="screen memories-screen" id="memories" aria-labelledby="memoriesTitle">
+      <div class="content-wrap">
+        <p class="eyebrow dark center">Desde el 08 · 08 · 2024</p>
+        <h2 class="script-title" id="memoriesTitle">Nuestra historia, Sara ♡</h2>
+        <p class="intro">Mi negra, esta es nuestra primera Navidad a la distancia, pero ni un kilómetro cambia todo lo que hemos construido.</p>
+
+        <div class="counter-card">
+          <span class="counter-label">Todo este tiempo eligiéndonos</span>
+          <strong id="daysTogether">—</strong>
+          <span>desde aquel 8 de agosto de 2024</span>
+        </div>
+
+        <div class="section-heading"><span>01</span><div><h3>Nuestros recuerdos</h3><p>Cinco momentos que guardo con cariño.</p></div></div>
+        <div class="photo-grid" id="photoGrid">
+          <button class="photo-card tilt-left" data-photo="1" type="button"><img src="assets/fotos/foto1.jpg" alt="Recuerdo número uno"><span>Mi lugar favorito: contigo ♡</span></button>
+          <button class="photo-card tilt-right" data-photo="2" type="button"><img src="assets/fotos/foto2.jpg" alt="Recuerdo número dos"><span>Una sonrisa que lo dice todo</span></button>
+          <button class="photo-card tilt-left" data-photo="3" type="button"><img src="assets/fotos/foto3.jpg" alt="Recuerdo número tres"><span>Un abrazo que quiero repetir</span></button>
+          <button class="photo-card tilt-right" data-photo="4" type="button"><img src="assets/fotos/foto4.jpg" alt="Recuerdo número cuatro"><span>Así, juntitos, mi negra</span></button>
+          <button class="photo-card photo-wide tilt-left" data-photo="5" type="button"><img src="assets/fotos/foto5.jpg" alt="Recuerdo número cinco"><span>Que nunca nos falten momentos así ✨</span></button>
+        </div>
+
+        <div class="distance-card">
+          <div class="distance-icon">♡</div>
+          <p class="eyebrow dark">Nuestra primera Navidad separados</p>
+          <h3>Lejos en distancia,<br>cerquita en el corazón.</h3>
+          <p>Me habría encantado tenerte aquí, mi negra, abrazarte y compartir esta fecha contigo. Esta vez no puedo hacerlo en persona, pero no quería dejar pasar la Navidad sin recordarte cuánto te amo.</p>
+        </div>
+
+        <div class="letter-section">
+          <div class="section-heading"><span>02</span><div><h3>Una carta para ti</h3><p>Hay cosas que merecen su propio momento.</p></div></div>
+          <button class="letter-envelope" id="openLetter" type="button" aria-expanded="false">
+            <span class="envelope-heart">♡</span><span class="envelope-label">Toca para abrir tu carta</span><span class="envelope-flap"></span>
+          </button>
+          <article class="letter hidden" id="letter">
+            <p class="letter-date">24 · 25 diciembre 2026</p>
+            <h3>Para Sara, mi negra ❤️</h3>
+            <p>Desde el 8 de agosto de 2024 empezó una de mis historias favoritas: la nuestra, Sara. Y desde entonces me encanta tenerte en mi vida. Y aunque esta Navidad nos toque pasarla separados por primera vez, no quería dejar que la distancia hiciera que este día se sintiera como cualquier otro.</p>
+            <p>Me habría encantado tenerte cerquita, abrazarte y compartir contigo cada pedacito de esta Navidad. Pero quiero que sepas que, aunque hoy no pueda darte ese abrazo en persona, estás presente en mis pensamientos y en todo el cariño que te mando.</p>
+            <p>Gracias, mi negra, por las risas, los planes, las ocurrencias, los días bonitos y también por seguir construyendo esto conmigo. No todo tiene que salir perfecto para que lo nuestro sea especial. Quiero que sigamos creciendo, aprendiendo y sumando recuerdos.</p>
+            <p>Esta es nuestra primera Navidad a la distancia, no una Navidad sin ti. Te amo, y espero que sea una de muchísimas Navidades que todavía nos esperan juntos. ❤️</p>
+            <p class="signature">Con amor,<br>Chago ♡</p>
+          </article>
+        </div>
+
+        <div class="final-card">
+          <div class="final-characters" aria-label="Santa, My Melody y Panda">🎅🏻　🎀🐰　🐼</div>
+          <p class="eyebrow">Un último detallito</p>
+          <h3>Feliz Navidad, mi negra</h3>
+          <p>Mi deseo favorito es seguir creando recuerdos contigo, Sara. Te elijo hoy y quiero seguir eligiéndote. ♡</p>
+          <button class="button button-gold" id="finalGift" type="button">Abrir último regalito 🎁</button>
+          <p class="final-message hidden" id="finalMessage">¡Te mando el abrazo más grande y millones de besitos, mi negra! Con amor, Chago. 💋💗</p>
+        </div>
+        <footer>Sara &amp; Chago · Desde el 08.08.2024 · Aun a la distancia, contigo ♡</footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Cerrar fotografía">×</button>
+    <img id="lightboxImage" src="" alt="Fotografía ampliada">
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
